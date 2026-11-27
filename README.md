@@ -1,6 +1,6 @@
 # FraudShield
 
-**Graph-based money-flow tracing and AI-assisted money-mule detection and prevention.**
+##Graph-based money-flow tracing and AI-assisted money-mule detection and prevention.
 
 A full working prototype that tackles a common Indian cyber-fraud pattern. A criminal takes over victims' bank
 accounts in several states and pushes the stolen money into an innocent person's account, promising them a small
